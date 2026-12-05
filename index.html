@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عيادة د. رامز زاهر للأسنان | نموذج تجريبي</title>
+<meta name="description" content="نموذج تجريبي لصفحة عيادة أسنان: الخدمات، العروض، والحجز على واتساب. البيانات والأسعار أمثلة للتوضيح.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#072A3D;
+    --navy-2:#0B3D52;
+    --mint:#12B8A6;
+    --aqua:#2ED3E0;
+    --violet:#7C6CF0;
+    --cream:#F4FBFA;
+    --ink:#0B2230;
+    --muted:#5B7383;
+    --line:rgba(7,42,61,.10);
+    --card:#FFFFFF;
+    --shadow:0 18px 40px -22px rgba(7,42,61,.45);
+    --radius:22px;
+    --max:1120px;
+    --font:'Cairo',system-ui,'Segoe UI',Tahoma,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;font-family:var(--font);color:var(--ink);background:var(--cream);
+    line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+    padding-top:0;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{margin:0;line-height:1.25;letter-spacing:-.2px}
+  p{margin:0}
+  .wrap{width:min(var(--max),92vw);margin-inline:auto}
+  .demo-bar{
+    background:linear-gradient(90deg,#072A3D,#0B3D52 55%,#123F5A);
+    color:#FFE9A8;font-size:.82rem;font-weight:700;text-align:center;
+    padding:.55rem 1rem;position:sticky;top:0;z-index:60;
+    border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .demo-bar span{opacity:.85;font-weight:600}
+  /* nav */
+  .nav{
+    position:sticky;top:34px;z-index:50;
+    backdrop-filter:blur(14px);background:rgba(244,251,250,.82);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-in{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+  .brand{display:flex;align-items:center;gap:.6rem;font-weight:900;font-size:1.02rem;color:var(--navy)}
+  .brand .mark{
+    width:40px;height:40px;border-radius:13px;display:grid;place-items:center;
+    background:linear-gradient(140deg,var(--mint),var(--aqua) 60%,var(--violet));
+    color:#fff;box-shadow:0 10px 22px -12px rgba(18,184,166,.9);flex:0 0 auto;
+  }
+  .nav-links{display:none;gap:1.4rem;font-size:.95rem;font-weight:600;color:var(--navy-2)}
+  .nav-links a{position:relative;padding:.2rem 0}
+  .nav-links a::after{content:"";position:absolute;inset-inline:0;bottom:-2px;height:2px;background:var(--mint);transform:scaleX(0);transform-origin:right;transition:transform .3s}
+  .nav-links a:hover::after{transform:scaleX(1)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+    font-family:var(--font);font-weight:800;font-size:.98rem;border:0;cursor:pointer;
+    padding:.9rem 1.4rem;border-radius:999px;transition:transform .25s,box-shadow .25s,background .25s;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn-wa{background:linear-gradient(135deg,#1EBE5D,#12B8A6);color:#fff;box-shadow:0 14px 26px -14px rgba(18,184,166,.95)}
+  .btn-wa:hover{transform:translateY(-2px);box-shadow:0 20px 32px -16px rgba(18,184,166,1)}
+  .btn-ghost{background:#fff;color:var(--navy);border:1.5px solid var(--line);box-shadow:0 10px 20px -18px rgba(7,42,61,.6)}
+  .btn-ghost:hover{transform:translateY(-2px);border-color:rgba(18,184,166,.45)}
+  .nav .btn{padding:.6rem 1.1rem;font-size:.9rem}
+  /* hero */
+  .hero{position:relative;padding:3.4rem 0 2.4rem;overflow:hidden}
+  .hero::before,.hero::after{
+    content:"";position:absolute;border-radius:50%;filter:blur(50px);z-index:0;pointer-events:none;
+  }
+  .hero::before{width:420px;height:420px;background:rgba(46,211,224,.28);top:-140px;left:-120px;animation:drift 14s ease-in-out infinite alternate}
+  .hero::after{width:380px;height:380px;background:rgba(124,108,240,.18);bottom:-160px;right:-110px;animation:drift 18s ease-in-out infinite alternate-reverse}
+  @keyframes drift{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(26px,22px,0) scale(1.08)}}
+  .hero-grid{position:relative;z-index:1;display:grid;gap:2.2rem;align-items:center}
+  .pill{
+    display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.4rem .85rem;font-size:.8rem;font-weight:700;color:var(--navy-2);
+    box-shadow:var(--shadow);
+  }
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(18,184,166,.18)}
+  .hero h1{font-size:clamp(2rem,7vw,3.4rem);font-weight:900;color:var(--navy);margin:1rem 0 .8rem}
+  .grad{
+    background:linear-gradient(100deg,#12B8A6,#2ED3E0 40%,#7C6CF0 80%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    background-size:220% 100%;animation:slide 7s ease-in-out infinite alternate;
+  }
+  @keyframes slide{from{background-position:0% 50%}to{background-position:100% 50%}}
+  .hero p.lead{color:var(--muted);font-size:1.02rem;max-width:46ch;margin-bottom:1.4rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+  .hero-note{font-size:.82rem;color:var(--muted);display:flex;align-items:center;gap:.4rem}
+  /* hero card */
+  .hero-visual{position:relative}
+  .tooth-card{
+    background:linear-gradient(160deg,#fff,#F2FCFB 60%,#EEF3FF);
+    border:1px solid rgba(255,255,255,.9);border-radius:30px;padding:1.5rem;
+    box-shadow:0 30px 60px -30px rgba(7,42,61,.55);position:relative;overflow:hidden;
+  }
+  .tooth-card .glow{position:absolute;inset:auto -30% -40% -30%;height:220px;background:radial-gradient(circle at 50% 50%,rgba(46,211,224,.35),transparent 65%)}
+  .tooth-card h3{font-size:1.05rem;color:var(--navy);margin-bottom:.9rem}
+  .quick{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;position:relative}
+  .quick li{display:flex;align-items:center;gap:.6rem;font-size:.9rem;font-weight:600;color:var(--navy-2);background:#fff;border:1px solid var(--line);border-radius:14px;padding:.6rem .8rem}
+  .quick .ic{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:rgba(18,184,166,.12);color:#0E9488;flex:0 0 auto}
+  .float-badge{
+    position:absolute;background:#fff;border:1px solid var(--line);border-radius:16px;
+    padding:.5rem .8rem;font-size:.78rem;font-weight:800;color:var(--navy);
+    box-shadow:0 16px 30px -18px rgba(7,42,61,.6);display:flex;align-items:center;gap:.4rem;
+    animation:bob 5s ease-in-out infinite;
+  }
+  .float-badge.a{top:-14px;inset-inline-start:-10px}
+  .float-badge.b{bottom:-14px;inset-inline-end:-6px;animation-delay:-2.4s}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+  /* marquee */
+  .marquee{background:var(--navy);color:#D9F7F4;overflow:hidden;padding:.7rem 0;position:relative}
+  .marquee-track{display:flex;gap:2.2rem;width:max-content;animation:scroll 26s linear infinite;font-weight:700;font-size:.88rem}
+  .marquee-track span{display:inline-flex;align-items:center;gap:.6rem;opacity:.92}
+  .marquee-track span::before{content:"✦";color:var(--aqua)}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(50%)}}
+  /* sections */
+  section{padding:3.2rem 0}
+  .sec-head{max-width:60ch;margin-bottom:1.8rem}
+  .eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.06em;color:#0E9488;text-transform:uppercase}
+  .sec-head h2{font-size:clamp(1.5rem,4.6vw,2.2rem);color:var(--navy);margin:.4rem 0 .6rem;font-weight:900}
+  .sec-head p{color:var(--muted);font-size:.95rem}
+  .grid{display:grid;gap:1rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+    box-shadow:var(--shadow);transition:transform .35s,box-shadow .35s,border-color .35s;position:relative;overflow:hidden;
+  }
+  .card:hover{transform:translateY(-6px);border-color:rgba(18,184,166,.35);box-shadow:0 26px 50px -28px rgba(7,42,61,.6)}
+  .card .ic-lg{
+    width:48px;height:48px;border-radius:15px;display:grid;place-items:center;margin-bottom:.85rem;
+    background:linear-gradient(140deg,rgba(18,184,166,.16),rgba(124,108,240,.14));color:#0E9488;
+  }
+  .card h3{font-size:1.02rem;color:var(--navy);margin-bottom:.35rem;font-weight:800}
+  .card p{font-size:.88rem;color:var(--muted)}
+  .tag{
+    display:inline-block;font-size:.7rem;font-weight:800;color:#B4551B;background:#FFF3E6;
+    border:1px solid #FFDDBF;border-radius:999px;padding:.12rem .5rem;vertical-align:middle;
+  }
+  .price{display:flex;align-items:baseline;gap:.4rem;margin-top:.8rem;font-weight:900;color:var(--navy);font-size:1.25rem}
+  .price small{font-size:.72rem;font-weight:700;color:#B4551B}
+  /* offers */
+  .offers{background:linear-gradient(180deg,#fff, #EFFAF9 70%, #F4FBFA)}
+  .offer{display:grid;gap:.3rem}
+  .offer .top{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem}
+  .offer .ribbon{font-size:.7rem;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--violet),var(--aqua));padding:.2rem .6rem;border-radius:999px;white-space:nowrap}
+  .hint{font-size:.78rem;color:var(--muted);margin-top:.6rem;display:flex;gap:.4rem;align-items:flex-start}
+  .hint b{color:#B4551B;font-weight:800}
+  /* why */
+  .why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .why-card{display:flex;gap:.8rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:1rem;box-shadow:var(--shadow)}
+  .why-card .ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:rgba(46,211,224,.14);color:#0E9488;flex:0 0 auto}
+  .why-card h4{margin:0 0 .2rem;font-size:.92rem;color:var(--navy);font-weight:800}
+  .why-card p{font-size:.8rem;color:var(--muted);line-height:1.6}
+  .sample-note{font-size:.8rem;color:var(--muted);background:#fff;border:1px dashed rgba(7,42,61,.18);border-radius:14px;padding:.7rem .9rem;margin-bottom:1.1rem}
+  /* steps */
+  .steps{display:grid;gap:1rem;counter-reset:s}
+  .step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.3rem 1.3rem;box-shadow:var(--shadow)}
+  .step .num{
+    width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#fff;
+    background:linear-gradient(140deg,var(--mint),var(--aqua));margin-bottom:.7rem;
+  }
+  .step h3{font-size:1rem;color:var(--navy);margin-bottom:.25rem}
+  .step p{font-size:.86rem;color:var(--muted)}
+  /* location */
+  .loc-grid{display:grid;gap:1rem}
+  .map-card{
+    border-radius:26px;overflow:hidden;position:relative;min-height:230px;
+    background:
+      radial-gradient(circle at 20% 20%,rgba(46,211,224,.35),transparent 55%),
+      radial-gradient(circle at 80% 70%,rgba(124,108,240,.28),transparent 55%),
+      linear-gradient(140deg,#0B3D52,#072A3D);
+    color:#fff;display:grid;place-items:center;text-align:center;padding:1.6rem;border:1px solid rgba(255,255,255,.1);
+  }
+  .map-card .grid-lines{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:34px 34px;opacity:.7}
+  .map-card .inner{position:relative}
+  .map-card h3{font-size:1.2rem;margin-bottom:.4rem}
+  .map-card p{font-size:.85rem;color:#C9E7E4;margin-bottom:1rem}
+  .info-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+  .info-list li{display:flex;gap:.7rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:.8rem .9rem;font-size:.87rem;color:var(--navy-2);font-weight:600;box-shadow:var(--shadow)}
+  .info-list .ic{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:rgba(18,184,166,.12);color:#0E9488;flex:0 0 auto}
+  /* final cta */
+  .cta-final{padding:3.4rem 0 4rem}
+  .cta-box{
+    position:relative;overflow:hidden;border-radius:30px;padding:2.4rem 1.4rem;text-align:center;color:#fff;
+    background:linear-gradient(135deg,#072A3D,#0B3D52 55%,#123F5A);
+    box-shadow:0 40px 70px -40px rgba(7,42,61,.85);
+  }
+  .cta-box::after{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(46,211,224,.35),transparent 65%);top:-120px;inset-inline-end:-80px}
+  .cta-box h2{font-size:clamp(1.4rem,5vw,2rem);margin-bottom:.6rem;position:relative}
+  .cta-box p{color:#CFE9E6;font-size:.93rem;margin-bottom:1.4rem;position:relative}
+  .cta-box .btn{position:relative}
+  footer{padding:1.6rem 0 6rem;color:var(--muted);font-size:.8rem;text-align:center}
+  footer .fine{margin-top:.5rem;opacity:.85}
+  /* float whatsapp */
+  .wa-float{
+    position:fixed;inset-inline-start:16px;bottom:18px;z-index:70;
+    display:flex;align-items:center;gap:.55rem;background:#1EBE5D;color:#fff;
+    padding:.8rem 1.1rem;border-radius:999px;font-weight:800;font-size:.9rem;
+    box-shadow:0 18px 34px -14px rgba(30,190,93,.85);transition:transform .25s;
+  }
+  .wa-float:hover{transform:translateY(-3px) scale(1.02)}
+  .wa-float::before{content:"";position:absolute;inset:0;border-radius:999px;border:2px solid rgba(30,190,93,.55);animation:pulse 2.4s ease-out infinite}
+  @keyframes pulse{0%{transform:scale(1);opacity:.85}70%{transform:scale(1.35);opacity:0}100%{opacity:0}}
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+    html{scroll-behavior:auto}
+  }
+  @media (min-width:700px){
+    .grid.s3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .why-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .loc-grid{grid-template-columns:1.15fr .85fr;align-items:stretch}
+    .demo-bar{font-size:.88rem}
+  }
+  @media (min-width:900px){
+    .nav-links{display:flex}
+    .hero{padding:4.6rem 0 3.4rem}
+    .hero-grid{grid-template-columns:1.05fr .95fr;gap:3rem}
+    .hero h1{font-size:3.5rem}
+    section{padding:4.4rem 0}
+    .cta-box{padding:3.2rem 2rem}
+    .wa-float{inset-inline-start:24px;bottom:24px}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-bar" role="note">
+  نموذج تجريبي غير رسمي <span>— البيانات والأسعار أمثلة للتوضيح فقط</span>
+</div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="الرئيسية">
+      <span class="mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3.2c-1.6 0-2.4.7-3.7.7-1.6 0-2.6-.7-3.7.2-1.4 1.1-1.5 3.4-1 5.4.5 1.9 1.1 3.2 1.5 5 .4 1.9.4 4.1 1.4 5.1.9.9 2 .4 2.4-1 .4-1.3.4-2.6.8-3.9.2-.8.7-1.3 1.5-1.3s1.3.5 1.5 1.3c.4 1.3.4 2.6.8 3.9.4 1.4 1.5 1.9 2.4 1 1-1 1-3.2 1.4-5.1.4-1.8 1-3.1 1.5-5 .5-2 .4-4.3-1-5.4-1.1-.9-2.1-.2-3.7-.2-1.3 0-2.1-.7-3.7-.7Z" fill="currentColor"/></svg>
+      </span>
+      <span data-cfg="name">عيادة د. رامز زاهر للأسنان</span>
+    </a>
+    <nav class="nav-links" aria-label="روابط الصفحة">
+      <a href="#services">الخدمات</a>
+      <a href="#offers">العروض</a>
+      <a href="#booking">الحجز</a>
+      <a href="#location">العنوان</a>
+    </nav>
+    <a class="btn btn-wa" data-wa href="#" aria-label="احجز على واتساب">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1-.4-.1-1-.3-1.7-.6-2.9-1.3-4.8-4.3-4.9-4.5-.2-.2-1.2-1.6-1.2-3 0-1.4.7-2.1 1-2.4.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2c.1.2.1.4 0 .6l-.4.5c-.1.2-.3.3-.1.6.1.3.6 1.1 1.3 1.7.9.8 1.6 1.1 1.9 1.2.2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2Z"/></svg>
+      احجز على واتساب
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill"><span class="dot" aria-hidden="true"></span> عيادة أسنان في <span data-cfg="city">عين شمس، القاهرة</span></span>
+        <h1>ابتسامة مرتاحة تبدأ <span class="grad">بزيارة واحدة</span></h1>
+        <p class="lead">عيادة <span data-cfg="name">عيادة د. رامز زاهر للأسنان</span> — خدمات طب وتجميل الأسنان في مكان واحد، وحجز سريع على واتساب من غير مكالمات ولا انتظار.</p>
+        <div class="hero-cta">
+          <a class="btn btn-wa" data-wa href="#">احجز موعدك على واتساب</a>
+          <a class="btn btn-ghost" href="#services">اعرف الخدمات</a>
+        </div>
+        <div class="hero-note">
+          <span class="tag">مثال</span>
+          <span>المواعيد والأسعار على الصفحة أمثلة، وتُستبدل ببيانات العيادة الفعلية.</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="float-badge a" aria-hidden="true">🦷 زراعة وتقويم</div>
+        <div class="float-badge b" aria-hidden="true">💬 حجز على واتساب</div>
+        <div class="tooth-card">
+          <div class="glow" aria-hidden="true"></div>
+          <h3>إيه اللي بتلاقيه في العيادة؟</h3>
+          <ul class="quick">
+            <li><span class="ic" aria-hidden="true">✓</span> كشف وتشخيص وشرح واضح للخطة</li>
+            <li><span class="ic" aria-hidden="true">✓</span> زراعة وتقويم وتجميل أسنان</li>
+            <li><span class="ic" aria-hidden="true">✓</span> تنظيف وتبييض وعلاج جذور</li>
+            <li><span class="ic" aria-hidden="true">✓</span> مواعيد مرنة وحجز واتساب بضغطة</li>
+          </ul>
+          <p class="hint"><span class="tag">مثال</span> <span>النقاط دي نص تجريبي يتعدّل حسب خدمات العيادة الحقيقية.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>زراعة أسنان</span><span>تقويم</span><span>تبييض وتنظيف</span><span>حشو وعلاج جذور</span><span>تركيبات وتيجان</span><span>أسنان أطفال</span>
+      <span>زراعة أسنان</span><span>تقويم</span><span>تبييض وتنظيف</span><span>حشو وعلاج جذور</span><span>تركيبات وتيجان</span><span>أسنان أطفال</span>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">الخدمات</span>
+        <h2>خدمات الأسنان في مكان واحد</h2>
+        <p>قائمة الخدمات والشروح أمثلة توضيحية، وتُكتب نهائيًا حسب تخصصات العيادة.</p>
+      </div>
+      <div class="grid s3">
+        <article class="card reveal" style="--d:0ms">
+          <div class="ic-lg" aria-hidden="true">🦷</div>
+          <h3>زراعة الأسنان</h3>
+          <p>تعويض الأسنان المفقودة بزراعة، مع تقييم أولي للحالة قبل البدء.</p>
+          <div class="price">٠٠٠٠ ج <small>سعر تجريبي يُستبدل</small></div>
+        </article>
+        <article class="card reveal" style="--d:70ms">
+          <div class="ic-lg" aria-hidden="true">😁</div>
+          <h3>تقويم الأسنان</h3>
+          <p>خطة تقويم مناسبة للحالة، مع متابعة دورية لمراحل العلاج.</p>
+          <div class="price">٠٠٠٠ ج <small>سعر تجريبي يُستبدل</small></div>
+        </article>
+        <article class="card reveal" style="--d:140ms">
+          <div class="ic-lg" aria-hidden="true">✨</div>
+          <h3>تبييض وتنظيف</h3>
+          <p>تنظيف الجير وتبييض للحصول على مظهر أنظف وأكثر إشراقًا.</p>
+          <div class="price">٠٠٠٠ ج <small>سعر تجريبي يُستبدل</small></div>
+        </article>
+        <article class="card reveal" style="--d:0ms">
+          <div class="ic-lg" aria-hidden="true">🩺</div>
+          <h3>حشو وعلاج جذور</h3>
+          <p>علاج التسوس والتهابات العصب بأدوات حديثة وتخدير موضعي.</p>
+          <div class="price">٠٠٠٠ ج <small>سعر تجريبي يُستبدل</small></div>
+        </article>
+        <article class="card reveal" style="--d:70ms">
+          <div class="ic-lg" aria-hidden="true">👑</div>
+          <h3>تركيبات وتيجان</h3>
+          <p>تركيبات ثابتة وتيجان لإعادة شكل ووظيفة الأسنان.</p>
+          <div class="price">٠٠٠٠ ج <small>سعر تجريبي يُستبدل</small></div>
+        </article>
+        <article class="card reveal" style="--d:140ms">
+          <div class="ic-lg" aria-hidden="true">🧸</div>
+          <h3>أسنان الأطفال</h3>
+          <p>تعامل هادي مع الأطفال ووقاية من التسوس من سن مبكرة.</p>
+          <div class="price">٠٠٠٠ ج <small>سعر تجريبي يُستبدل</small></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="offers" class="offers">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">العروض</span>
+        <h2>عروض الشهر <span class="tag">أسعار تجريبية</span></h2>
+        <p>دي عروض توضيحية لشكل القسم. الأرقام والمدد والشروط كلها تُستبدل بعروض العيادة الحقيقية.</p>
+      </div>
+      <div class="grid s3">
+        <article class="card offer reveal" style="--d:0ms">
+          <div class="top">
+            <h3>كشف واستشارة</h3>
+            <span class="ribbon">عرض تجريبي</span>
+          </div>
+          <p>كشف أولي وتشخيص وشرح خطة العلاج.</p>
+          <div class="price">٠٠٠ ج <small>سعر تجريبي يُستبدل</small></div>
+        </article>
+        <article class="card offer reveal" style="--d:70ms">
+          <div class="top">
+            <h3>تنظيف + تبييض</h3>
+            <span class="ribbon">عرض تجريبي</span>
+          </div>
+          <p>باكدج تنظيف الجير مع جلسة تبييض.</p>
+          <div class="price">٠٠٠٠ ج <small>سعر تجريبي يُستبدل</small></div>
+        </article>
+        <article class="card offer reveal" style="--d:140ms">
+          <div class="top">
+            <h3>تقسيط على الفيزا</h3>
+            <span class="ribbon">عرض تجريبي</span>
+          </div>
+          <p>إمكانية التقسيط على الفيزا للعلاجات — التفاصيل والبنوك تُكتب بعد التأكيد.</p>
+          <div class="price">حسب العلاج <small>شروط التقسيط أمثلة</small></div>
+        </article>
+      </div>
+      <p class="hint reveal"><b>تنبيه:</b> العروض المعروضة هنا أمثلة فقط، وأي عرض نهائي بيتحدد من العيادة.</p>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">ليه العيادة</span>
+        <h2>ليه تختار العيادة؟</h2>
+        <p>النقاط التالية نص تجريبي عام، تُستبدل بمزايا العيادة الفعلية بعد تأكيدها.</p>
+      </div>
+      <div class="sample-note reveal">المزايا دي أمثلة للتوضيح، وتُستبدل بتفاصيل العيادة بعد تأكيدها.</div>
+      <div class="grid why-grid">
+        <div class="why-card reveal" style="--d:0ms">
+          <span class="ic" aria-hidden="true">🧼</span>
+          <div><h4>تعقيم ونظافة</h4><p>إجراءات تعقيم معلنة وواضحة للمريض.</p></div>
+        </div>
+        <div class="why-card reveal" style="--d:60ms">
+          <span class="ic" aria-hidden="true">🔬</span>
+          <div><h4>أجهزة حديثة</h4><p>أدوات تشخيص وعلاج محدثة.</p></div>
+        </div>
+        <div class="why-card reveal" style="--d:120ms">
+          <span class="ic" aria-hidden="true">🕒</span>
+          <div><h4>مواعيد مرنة</h4><p>أوقات تناسب الشغل والدراسة <span class="tag">مثال</span>.</p></div>
+        </div>
+        <div class="why-card reveal" style="--d:180ms">
+          <span class="ic" aria-hidden="true">💬</span>
+          <div><h4>متابعة على واتساب</h4><p>تذكير بالموعد ومتابعة بعد الزيارة.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking" style="background:linear-gradient(180deg,#F4FBFA,#FFFFFF)">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">الحجز</span>
+        <h2>احجز في ٣ خطوات</h2>
+        <p>مفيش نماذج طويلة ولا انتظار على التليفون.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal" style="--d:0ms">
+          <div class="num">١</div>
+          <h3>اضغط زر واتساب</h3>
+          <p>هيفتح لك واتساب العيادة على طول برسالة جاهزة.</p>
+        </div>
+        <div class="step reveal" style="--d:80ms">
+          <div class="num">٢</div>
+          <h3>قول الخدمة والوقت</h3>
+          <p>اكتب نوع العلاج واليوم اللي يناسبك.</p>
+        </div>
+        <div class="step reveal" style="--d:160ms">
+          <div class="num">٣</div>
+          <h3>استلم تأكيد الموعد</h3>
+          <p>العيادة ترد عليك وتأكد الميعاد.</p>
+        </div>
+      </div>
+      <div style="margin-top:1.4rem" class="reveal">
+        <a class="btn btn-wa" data-wa href="#">ابدأ الحجز على واتساب</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="location">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">العنوان</span>
+        <h2>مكان العيادة</h2>
+        <p>العنوان التفصيلي ومواعيد العمل تُضاف بعد تأكيدها من العيادة.</p>
+      </div>
+      <div class="loc-grid">
+        <div class="map-card reveal">
+          <div class="grid-lines" aria-hidden="true"></div>
+          <div class="inner">
+            <h3 data-cfg="city">عين شمس، القاهرة</h3>
+            <p>اضغط لفتح الموقع على خرائط جوجل</p>
+            <a class="btn btn-ghost" data-map href="#" target="_blank" rel="noopener">افتح على خرائط جوجل</a>
+          </div>
+        </div>
+        <ul class="info-list reveal">
+          <li><span class="ic" aria-hidden="true">📍</span> <span><span data-cfg="city">عين شمس، القاهرة</span> <span class="tag">العنوان التفصيلي يُضاف</span></span></li>
+          <li><span class="ic" aria-hidden="true">🕘</span> <span>المواعيد: ٠٠:٠٠ – ٠٠:٠٠ <span class="tag">مواعيد تجريبية</span></span></li>
+          <li><span class="ic" aria-hidden="true">📞</span> <span data-cfg="phoneDisplay">٠١٢٧ ٧٦٦ ٦٥٥٩</span></li>
+          <li><span class="ic" aria-hidden="true">💳</span> <span>تقسيط على الفيزا <span class="tag">حسب تأكيد العيادة</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <div class="wrap">
+      <div class="cta-box reveal">
+        <h2>جاهز تحجز موعدك؟</h2>
+        <p>ابعت رسالة على واتساب، والعيادة ترد عليك لتأكيد الميعاد.</p>
+        <a class="btn btn-wa" data-wa href="#">احجز على واتساب</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong data-cfg="name">عيادة د. رامز زاهر للأسنان</strong> — <span data-cfg="city">عين شمس، القاهرة</span></div>
+    <div class="fine">الصفحة دي نموذج تجريبي غير رسمي. كل الأسعار والمواعيد والعروض والمزايا المعروضة أمثلة للتوضيح، وتُستبدل ببيانات العيادة الفعلية بعد موافقتها.</div>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa href="#" aria-label="احجز على واتساب">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1-.4-.1-1-.3-1.7-.6-2.9-1.3-4.8-4.3-4.9-4.5-.2-.2-1.2-1.6-1.2-3 0-1.4.7-2.1 1-2.4.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2c.1.2.1.4 0 .6l-.4.5c-.1.2-.3.3-.1.6.1.3.6 1.1 1.3 1.7.9.8 1.6 1.1 1.9 1.2.2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2Z"/></svg>
+  واتساب
+</a>
+
+<script>
+/* ============================================================
+   CONFIG — عدّل القيم دي بس لإعادة استخدام الصفحة لأي عيادة
+   ============================================================ */
+const CONFIG = {
+  name: "عيادة د. رامز زاهر للأسنان",
+  city: "عين شمس، القاهرة",
+  phone: "201277666559",              // رقم واتساب بالكود الدولي بدون +
+  phoneDisplay: "٠١٢٧ ٧٦٦ ٦٥٥٩",
+  mapsQuery: "عيادة أسنان عين شمس القاهرة",
+  waMessage: "السلام عليكم، عايز أحجز موعد في العيادة. الخدمة المطلوبة: ... والوقت المناسب ليا: ..."
+};
+
+(function () {
+  const wa = "https://wa.me/" + CONFIG.phone + "?text=" + encodeURIComponent(CONFIG.waMessage);
+  document.querySelectorAll("[data-wa]").forEach(function (a) { a.href = wa; });
+  document.querySelectorAll('[data-cfg="name"]').forEach(function (el) { el.textContent = CONFIG.name; });
+  document.querySelectorAll('[data-cfg="city"]').forEach(function (el) { el.textContent = CONFIG.city; });
+  document.querySelectorAll('[data-cfg="phoneDisplay"]').forEach(function (el) { el.textContent = CONFIG.phoneDisplay; });
+  document.querySelectorAll("[data-map]").forEach(function (a) {
+    a.href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(CONFIG.mapsQuery);
+  });
+
+  // scroll reveal
+  const items = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          const d = e.target.style.getPropertyValue("--d") || "0ms";
+          e.target.style.transitionDelay = d;
+          e.target.classList.add("in");
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.14, rootMargin: "0px 0px -40px 0px" });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add("in"); });
+  }
+})();
+</script>
+</body>
+</html>
