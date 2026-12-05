@@ -72,7 +72,8 @@
   .btn-wa:hover{transform:translateY(-2px);box-shadow:0 20px 32px -16px rgba(18,184,166,1)}
   .btn-ghost{background:#fff;color:var(--navy);border:1.5px solid var(--line);box-shadow:0 10px 20px -18px rgba(7,42,61,.6)}
   .btn-ghost:hover{transform:translateY(-2px);border-color:rgba(18,184,166,.45)}
-  .nav .btn{padding:.6rem 1.1rem;font-size:.9rem}
+  .nav .btn{padding:.6rem 1.1rem;font-size:.9rem;white-space:nowrap}
+  @media (max-width:699px){.nav .btn{display:none}.brand{font-size:.92rem}.brand .mark{width:34px;height:34px}}
   /* hero */
   .hero{position:relative;padding:3.4rem 0 2.4rem;overflow:hidden}
   .hero::before,.hero::after{
@@ -126,7 +127,7 @@
   .marquee-track span::before{content:"✦";color:var(--aqua)}
   @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(50%)}}
   /* sections */
-  section{padding:3.2rem 0}
+  section{padding:3.2rem 0;scroll-margin-top:96px}
   .sec-head{max-width:60ch;margin-bottom:1.8rem}
   .eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.06em;color:#0E9488;text-transform:uppercase}
   .sec-head h2{font-size:clamp(1.5rem,4.6vw,2.2rem);color:var(--navy);margin:.4rem 0 .6rem;font-weight:900}
@@ -471,7 +472,7 @@
         <ul class="info-list reveal">
           <li><span class="ic" aria-hidden="true">📍</span> <span><span data-cfg="city">عين شمس، القاهرة</span> <span class="tag">العنوان التفصيلي يُضاف</span></span></li>
           <li><span class="ic" aria-hidden="true">🕘</span> <span>المواعيد: ٠٠:٠٠ – ٠٠:٠٠ <span class="tag">مواعيد تجريبية</span></span></li>
-          <li><span class="ic" aria-hidden="true">📞</span> <span data-cfg="phoneDisplay">٠١٢٧ ٧٦٦ ٦٥٥٩</span></li>
+          <li><span class="ic" aria-hidden="true">📞</span> <span data-cfg="phoneDisplay" dir="ltr">0127 766 6559</span></li>
           <li><span class="ic" aria-hidden="true">💳</span> <span>تقسيط على الفيزا <span class="tag">حسب تأكيد العيادة</span></span></li>
         </ul>
       </div>
@@ -510,7 +511,7 @@ const CONFIG = {
   name: "عيادة د. رامز زاهر للأسنان",
   city: "عين شمس، القاهرة",
   phone: "201277666559",              // رقم واتساب بالكود الدولي بدون +
-  phoneDisplay: "٠١٢٧ ٧٦٦ ٦٥٥٩",
+  phoneDisplay: "0127 766 6559",
   mapsQuery: "عيادة أسنان عين شمس القاهرة",
   waMessage: "السلام عليكم، عايز أحجز موعد في العيادة. الخدمة المطلوبة: ... والوقت المناسب ليا: ..."
 };
