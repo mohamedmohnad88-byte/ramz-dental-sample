@@ -103,7 +103,7 @@
   .tooth-card{
     background:linear-gradient(160deg,#fff,#F2FCFB 60%,#EEF3FF);
     border:1px solid rgba(255,255,255,.9);border-radius:30px;padding:1.5rem;
-    box-shadow:0 30px 60px -30px rgba(7,42,61,.55);position:relative;overflow:hidden;
+    box-shadow:0 30px 60px -30px rgba(7,42,61,.55);position:relative;overflow:hidden;z-index:1;
   }
   .tooth-card .glow{position:absolute;inset:auto -30% -40% -30%;height:220px;background:radial-gradient(circle at 50% 50%,rgba(46,211,224,.35),transparent 65%)}
   .tooth-card h3{font-size:1.05rem;color:var(--navy);margin-bottom:.9rem}
@@ -114,10 +114,10 @@
     position:absolute;background:#fff;border:1px solid var(--line);border-radius:16px;
     padding:.5rem .8rem;font-size:.78rem;font-weight:800;color:var(--navy);
     box-shadow:0 16px 30px -18px rgba(7,42,61,.6);display:flex;align-items:center;gap:.4rem;
-    animation:bob 5s ease-in-out infinite;
+    animation:bob 5s ease-in-out infinite;z-index:3;
   }
-  .float-badge.a{top:-14px;inset-inline-start:-10px}
-  .float-badge.b{bottom:-14px;inset-inline-end:-6px;animation-delay:-2.4s}
+  .float-badge.a{top:-16px;inset-inline-start:-8px}
+  .float-badge.b{bottom:-16px;inset-inline-end:-4px;animation-delay:-2.4s}
   @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
   /* marquee */
   .marquee{background:var(--navy);color:#D9F7F4;overflow:hidden;padding:.7rem 0;position:relative}
